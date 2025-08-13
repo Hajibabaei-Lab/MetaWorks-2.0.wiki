@@ -117,42 +117,6 @@ ORFfinder -help
 snakemake --version
 ```
 
-### Method 3: ⚙️ Manual Installation
-
-For advanced users who want full control over the installation (DIY style!):
-
-#### Step 1: Install System Dependencies
-
-Install required system packages (Ubuntu/Debian example):
-```bash
-sudo apt update
-sudo apt install build-essential wget curl git python3 python3-pip
-```
-
-#### Step 2: Install Python Dependencies
-
-```bash
-# Install Snakemake and other Python dependencies
-pip3 install snakemake pandas biopython
-```
-
-#### Step 3: Install Bioinformatics Tools
-
-You'll need to manually install the tools specified in the `environment.yml` file. Common tools include:
-- BLAST+
-- VSEARCH
-- CUTADAPT
-- And others as specified in your environment file
-
-#### Step 4: Install ORFfinder
-
-```bash
-wget ftp://ftp.ncbi.nlm.nih.gov/genomes/TOOLS/ORFfinder/linux-i64/ORFfinder.gz
-gunzip ORFfinder.gz
-chmod +x ORFfinder
-sudo mv ORFfinder /usr/local/bin/
-```
-
 ## 🚀 Usage Examples
 
 ### Running MetaWorks Pipeline
