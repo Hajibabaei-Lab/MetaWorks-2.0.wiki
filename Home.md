@@ -4,7 +4,7 @@
 <a href="https://github.com/yourusername/MetaWorks-2.0/network/members"><img src="https://img.shields.io/github/forks/yourusername/MetaWorks-2.0?style=social" alt="GitHub forks"></a>
 <a href="https://github.com/yourusername/MetaWorks-2.0/issues"><img src="https://img.shields.io/github/issues/yourusername/MetaWorks-2.0" alt="GitHub issues"></a></p>
 <blockquote>
-<p><strong>Enhanced MetaWorks Pipeline</strong>: An improved and extended version of the original MetaWorks multi-marker metabarcode processing pipeline</p>
+<p><strong>MetaWorks Pipeline Update</strong>: An improved and extended version of the original MetaWorks multi-marker metabarcode processing pipeline</p>
 </blockquote>
 <h2>🚀 What's New in This Fork</h2>
 <p>This enhanced version of MetaWorks builds upon the excellent foundation established by Porter &amp; Hajibabaei (2022), adding significant improvements:</p>
