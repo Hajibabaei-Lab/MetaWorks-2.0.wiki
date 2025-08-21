@@ -39,7 +39,7 @@ sudo usermod -aG docker $USER
 
 ```bash
 # Clone the MetaWorks repository
-git clone https://github.com/your-repo/MetaWorks.git
+git clone https://github.com/Hajibabaei-Lab/MetaWorks-2.0.git
 cd MetaWorks
 
 # Build the Docker image
@@ -87,7 +87,7 @@ bash Mambaforge-Linux-x86_64.sh
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-repo/MetaWorks.git
+git clone https://github.com/Hajibabaei-Lab/MetaWorks-2.0.git
 cd MetaWorks
 
 # Create conda environment from environment.yml
